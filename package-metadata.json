@@ -1,5 +1,6 @@
 {
   "name": "Pimp My Sublime Text",
+  "description": "Personal package for Sublime Text.",
   "details": "https://github.com/mkempe/Pimp-My-Sublime-Text",
   "labels": ["pimp"],
   "releases": [

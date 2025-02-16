@@ -1,7 +1,7 @@
 <snippet>
   <description>[♻] Cleaned up.</description>
   <content>
-    <![CDATA[[♻] Cleaned up.]]>
+    <![CDATA[[♻] Cleaned up]]>
   </content>
   <tabTrigger>cleaned</tabTrigger>
   <scope>text.git.commit,text.git.rebase,text.hg.commit,text.plain</scope>
