@@ -1,7 +1,7 @@
 [Pimp My Sublime Text]
 ======================
 
-Personal package for [Sublime Text].
+***Making [Sublime Text] a little more sublime.***
 
 License
 -------
