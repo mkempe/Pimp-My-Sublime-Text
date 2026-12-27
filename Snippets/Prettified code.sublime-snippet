@@ -1,8 +1,0 @@
-<snippet>
-  <description>[➠] Prettified code.</description>
-  <content>
-    <![CDATA[[➠] Prettified code]]>
-  </content>
-  <tabTrigger>prettified</tabTrigger>
-  <scope>text.git.commit,text.git.rebase,text.hg.commit,text.plain</scope>
-</snippet>

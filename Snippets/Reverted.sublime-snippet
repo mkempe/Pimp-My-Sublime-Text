@@ -1,8 +1,0 @@
-<snippet>
-  <description>[➥] Reverted...</description>
-  <content>
-    <![CDATA[[➥] Reverted $0]]>
-  </content>
-  <tabTrigger>reverted</tabTrigger>
-  <scope>text.git.commit,text.git.rebase,text.hg.commit,text.plain</scope>
-</snippet>

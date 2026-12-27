@@ -1,0 +1,89 @@
+{
+  "completions": [
+    {
+      "annotation": "[✚] Added",
+      "contents": "[✚] Added $0",
+      "kind": "snippet",
+      "trigger": "added"
+    },
+    {
+      "annotation": "[➠] Adjusted",
+      "contents": "[➠] Adjusted $0",
+      "kind": "snippet",
+      "trigger": "adjusted"
+    },
+    {
+      "annotation": "[ci skip]",
+      "contents": "[ci skip] $0",
+      "kind": "snippet",
+      "trigger": "ciskip"
+    },
+    {
+      "annotation": "[♻] Cleaned up",
+      "contents": "[♻] Cleaned up $0",
+      "kind": "snippet",
+      "trigger": "cleaned"
+    },
+    {
+      "annotation": "[❶] First commit",
+      "contents": "[❶] First commit",
+      "kind": "snippet",
+      "trigger": "first"
+    },
+    {
+      "annotation": "[✓] Fixed",
+      "contents": "[✓] Fixed $0",
+      "kind": "snippet",
+      "trigger": "fixed"
+    },
+    {
+      "annotation": "[➠] Improved",
+      "contents": "[➠] Improved $0",
+      "kind": "snippet",
+      "trigger": "improved"
+    },
+    {
+      "annotation": "[➦] Merged",
+      "contents": "[➦] Merged $0",
+      "kind": "snippet",
+      "trigger": "merged"
+    },
+    {
+      "annotation": "[➠] Modified",
+      "contents": "[➠] Modified $0",
+      "kind": "snippet",
+      "trigger": "modified"
+    },
+    {
+      "annotation": "[➠] Prettified",
+      "contents": "[➠] Prettified $0",
+      "kind": "snippet",
+      "trigger": "prettified"
+    },
+    {
+      "annotation": "[✖] Removed",
+      "contents": "[✖] Removed $0",
+      "kind": "snippet",
+      "trigger": "removed"
+    },
+    {
+      "annotation": "[➠] Renamed",
+      "contents": "[➠] Renamed $0",
+      "kind": "snippet",
+      "trigger": "renamed"
+    },
+    {
+      "annotation": "[➥] Reverted",
+      "contents": "[➥] Reverted $0",
+      "kind": "snippet",
+      "trigger": "reverted"
+    },
+    {
+      "annotation": "[➠] Updated",
+      "contents": "[➠] Updated $0",
+      "kind": "snippet",
+      "trigger": "updated"
+    },
+  ],
+  "scope": "text.git.commit,text.git.rebase"
+}
