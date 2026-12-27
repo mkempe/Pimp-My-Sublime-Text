@@ -61,6 +61,18 @@
       "trigger": "feat!"
     },
     {
+      "annotation": "fix",
+      "contents": "fix: $0",
+      "kind": "snippet",
+      "trigger": "fix"
+    },
+    {
+      "annotation": "fix!",
+      "contents": "fix!: $0",
+      "kind": "snippet",
+      "trigger": "fix!"
+    },
+    {
       "annotation": "perf",
       "contents": "perf: $0",
       "kind": "snippet",
