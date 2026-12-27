@@ -49,6 +49,18 @@
       "trigger": "docs!"
     },
     {
+      "annotation": "feat",
+      "contents": "feat: $0",
+      "kind": "snippet",
+      "trigger": "feat"
+    },
+    {
+      "annotation": "feat!",
+      "contents": "feat!: $0",
+      "kind": "snippet",
+      "trigger": "feat!"
+    },
+    {
       "annotation": "perf",
       "contents": "perf: $0",
       "kind": "snippet",
@@ -137,6 +149,12 @@
       "contents": "[➠] Adjusted $0",
       "kind": "snippet",
       "trigger": "adjusted"
+    },
+    {
+      "annotation": "[➠]",
+      "contents": "[➠] $0",
+      "kind": "snippet",
+      "trigger": "changed"
     },
     {
       "annotation": "[ci skip]",
